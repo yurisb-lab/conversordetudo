@@ -1,6 +1,6 @@
 # Conversor de Tudo
 
-Ferramentas para PDF, imagem, vídeo, áudio, planilhas e ZIP que rodam **direto no navegador**: nenhum arquivo é enviado para servidor, sem limite de tamanho ou quantidade, sem cadastro.
+Ferramentas para PDF, imagem, vídeo, áudio, planilhas e arquivos compactados (ZIP, RAR, 7Z) que rodam **direto no navegador**: nenhum arquivo é enviado para servidor, sem limite de tamanho ou quantidade, sem cadastro.
 
 É um único arquivo: `index.html`.
 
